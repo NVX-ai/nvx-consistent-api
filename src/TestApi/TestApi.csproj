@@ -13,6 +13,7 @@
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="Azure.Core" Version="1.59.0" />
         <PackageReference Include="BouncyCastle.Cryptography" Version="2.6.2" />
         <PackageReference Include="Flurl.Http" Version="4.0.2"/>
         <PackageReference Include="Microsoft.Azure.SignalR" Version="1.32.0" />
